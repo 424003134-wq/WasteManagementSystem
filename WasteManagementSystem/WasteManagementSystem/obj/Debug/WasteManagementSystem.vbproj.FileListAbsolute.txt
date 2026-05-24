@@ -1,0 +1,14 @@
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\bin\Debug\WasteManagementSystem.exe.config
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\bin\Debug\WasteManagementSystem.exe
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\bin\Debug\WasteManagementSystem.pdb
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\bin\Debug\WasteManagementSystem.xml
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.vbproj.AssemblyReference.cache
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.Dashboard.resources
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.Form1.resources
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.Resources.resources
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.WasteForm.resources
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.vbproj.GenerateResource.cache
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.vbproj.CoreCompileInputs.cache
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.exe
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.xml
+C:\Users\romie\Downloads\WasteManagementSystem\WasteManagementSystem\obj\Debug\WasteManagementSystem.pdb

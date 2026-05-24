@@ -1,0 +1,51 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+WasteManagementSystem
+</name>
+</assembly>
+<members>
+<member name="T:WasteManagementSystem.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:WasteManagementSystem.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:WasteManagementSystem.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:WasteManagementSystem.My.Resources.Resources._360_F_303600523_6BVE1h4BTX03nSW12rOTek1YQruGms7j">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:WasteManagementSystem.My.Resources.Resources._360_F_527318575_KiFwNsX9m8m0B7ccjniMoxMYwXlYy7n3">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:WasteManagementSystem.My.Resources.Resources._360_F_527318575_KiFwNsX9m8m0B7ccjniMoxMYwXlYy7n31">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:WasteManagementSystem.My.Resources.Resources.eco_friendly_recycling_theme_800_wht">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:WasteManagementSystem.My.Resources.Resources.Waste_Management_logo_svg">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+</members>
+</doc>
